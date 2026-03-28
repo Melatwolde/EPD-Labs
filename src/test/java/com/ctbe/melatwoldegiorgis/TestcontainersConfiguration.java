@@ -1,4 +1,4 @@
-package com.example.demo;
+package com.ctbe.melatwoldegiorgis;
 
 import org.springframework.boot.test.context.TestConfiguration;
 
